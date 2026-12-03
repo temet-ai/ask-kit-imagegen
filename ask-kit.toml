@@ -17,6 +17,7 @@ acts = [
   "imagegen.cancel: stop a queued or running job",
   "imagegen.library.createArea, imagegen.library.addReference, imagegen.library.feedback, imagegen.library.setStyle, imagegen.library.note, imagegen.library.sheet: save reference images, user decisions, style guidance and sheet exports; no image quota",
 ]
+fits = ["*.png", "*.jpg", "*.jpeg", "*.webp", "index.html"]
 
 [[settings]]
 key = "IMAGES_DIR"
