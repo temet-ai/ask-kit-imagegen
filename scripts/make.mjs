@@ -16,7 +16,7 @@ export const meta = {
     maxAttempts: "1 or 2 generation attempts; default 2",
     use: "where the image will be used; optional", size: "size or shape (square, 16:9, 1536x1024); optional",
     avoid: "what must not appear; optional", studio: "studio name, default default",
-    wait: "seconds to wait before handing back a running job, default 50",
+    wait: "seconds to wait before handing back a running job, default 50; 0 when queueing several jobs, then wait for them together",
   },
   returns: "compact job status, paths, elapsed time, validation and unresolved review checks with counts; full receipt through imagegen.job(id). Running or queued means it is still going (use wait with its id)",
   example: 'await scripts.run("make", { prompt: "a brass lighthouse icon, flat, no text", out: "assets/" })',
