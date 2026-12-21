@@ -4,7 +4,8 @@ Maintain an evolving reference library for the user's interest or project.
    an area if the user is establishing a new interest; explain the chosen name in the result.
 2. Import actual image files with addReference. Preserve source/attribution, useful search tags,
    the reference's role and specific borrowing instructions. A URL alone is metadata, not image
-   pixels; obtain an actual image through the caller's available tools before importing it.
+   pixels: download the image first (`sh("curl -fsSL -o <file> <url>")`, needs act), `view` it to
+   check it is the one meant, then import it.
 3. Record explicit feedback with feedback, preserving the wording. Supply exactly one reference
    or job id. Narrow role/tags when the user endorses only a specific aspect. Approval means it
    can guide future automatic selection; candidate/rejected/archived references cannot.
